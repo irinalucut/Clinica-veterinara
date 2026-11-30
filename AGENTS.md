@@ -1,0 +1,24 @@
+# Clinica veterinara
+
+A web app for a veterinary clinic, built for the course "Tehnologii și aplicații
+web" at Universitatea Emanuel din Oradea. Vue 3 + Vite + Tailwind CSS 4.
+
+## Non-standard
+- Everything runs in Docker (compose.yaml): run yarn and vite inside the
+  container, not on the host.
+- Yarn 4 with node_modules (.yarnrc.yml). Do not use npm.
+
+## Structure
+src/ Vue app (components/, assets/) · public/ static files · .docker/ container image · docs/ project memory · bin/ checks
+
+## Where to look
+- docs/state.md: first, in every session
+- docs/hard-rules.md: before you change any file
+- docs/dev-environment.md: how to start the project
+- docs/testing.md: before you say something works
+- docs/architecture.md: before you add a module or change how parts connect
+- docs/conventions.md: before you write code or commit
+- docs/workflow.md: before you open a pull request or release
+- docs/decisions.md: before you reopen a decision
+- docs/specs/: the spec, before you build anything
+- docs/ai-log.md: the human's own AI log; read it, never edit it

@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# From the course template
+coverage/
+.env
+Thumbs.db
