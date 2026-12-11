@@ -3,6 +3,8 @@ import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ command }) => ({
   plugins: [vue(), tailwindcss()],
-})
+  // GitHub Pages serves the site from /<repo>/, not from the domain root.
+  base: command === 'build' ? '/Clinica-veterinara/' : '/',
+}))
