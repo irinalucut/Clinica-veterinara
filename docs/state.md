@@ -7,11 +7,15 @@ Update it at the end of a work session. Delete what is finished.
 
 ## In progress
 
-- TODO: what is being worked on right now, one line each.
+- Nothing yet: the app is still the Vite starter page (src/components/HelloWorld.vue).
+  Next step: write the first spec in docs/specs/ (for example the home page of the clinic).
 
 ## Open questions
 
-- TODO: questions that block or shape the work, with who can answer them.
+- Fill in docs/conventions.md (code style, branches, commit messages) and the
+  first entries of docs/decisions.md. Who answers: Irina.
+- package-lock.json is committed, but the project uses Yarn only. Delete it?
+  Who answers: Irina.
 
 ## Rejected proposals
 

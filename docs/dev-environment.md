@@ -41,4 +41,18 @@ docker compose down
 
 ## Common problems
 
-TODO: problems that actually happened, each with its fix.
+**Push rejected: "Can't push refs to remote. Try running Pull first."**
+(2026-12-11) The repository on GitHub had a commit made on the website
+(the Pages workflow) that the local repository did not have, and the two
+histories had no commit in common. Fix:
+
+```
+git pull --no-rebase origin main --allow-unrelated-histories --no-edit
+git push -u origin main
+```
+
+**The page on GitHub Pages loads without CSS or JS (404 on /assets/...).**
+(2026-12-11) The site is served from /Clinica-veterinara/, not from the root,
+and the build linked files from /. Fix: `base: '/Clinica-veterinara/'` for
+builds in vite.config.js. The workflow must also run `yarn build`, because
+dist/ is not committed.

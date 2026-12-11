@@ -1,6 +1,6 @@
 # <Feature name>
 
-Status: draft · Owner: <your name>
+Status: draft · Owner: <Irina Lucut>
 
 This file is the model for every spec, not a spec itself. For each feature,
 copy it to docs/specs/<feature>.md and replace every <...>. Keep the four

@@ -13,4 +13,13 @@ pull request or making a release.
 
 ## Releases
 
-TODO: how a version is released or deployed, if the project has that step.
+Every push to main deploys the app to GitHub Pages:
+https://irinalucut.github.io/Clinica-veterinara/
+
+The workflow .github/workflows/static.yml installs the dependencies, runs
+`yarn build` and publishes dist/. It takes one or two minutes; follow it in
+the Actions tab on GitHub. If it fails, the old version stays online.
+
+dist/ is not committed: it is built by the workflow.
+The Vite base path is /Clinica-veterinara/ (vite.config.js); if the repository
+is renamed, change it there too.
