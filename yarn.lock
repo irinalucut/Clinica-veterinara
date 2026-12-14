@@ -552,6 +552,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"bootstrap-icons@npm:^1.13.2":
+  version: 1.13.2
+  resolution: "bootstrap-icons@npm:1.13.2"
+  checksum: 10c0/865f6e036836432cbbf7587406a2822674bcb79d4e5f454c081d6c664ee3b429ec9e5807851be6245a2059be32055790a6e23cceacc1badd38d2d271aff9c77b
+  languageName: node
+  linkType: hard
+
 "chownr@npm:^3.0.0":
   version: 3.0.0
   resolution: "chownr@npm:3.0.0"
@@ -565,6 +572,7 @@ __metadata:
   dependencies:
     "@tailwindcss/vite": "npm:^4.3.5"
     "@vitejs/plugin-vue": "npm:^6.0.11"
+    bootstrap-icons: "npm:^1.13.2"
     tailwindcss: "npm:^4.3.5"
     vite: "npm:^8.4.0"
     vue: "npm:^3.5.46"
