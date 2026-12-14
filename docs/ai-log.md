@@ -62,7 +62,7 @@ TODO: your first entry. done :)
 pluggin api false -false indica que quieres desactivar Options API para reducir funcionalidades del runtime de Vue que no necesitas.
 - scris interfete 
 -skill pt escalidraw (comprobar a ver si funciona y lo tiene en cuenta)
--pg login 
+-pg login  (flatixon modif logo feillo, png en folder pictures )
 - machetas para todas las pantallas 32
 - 3 machetas para el mobil Animalele mele», «Programare nouă» y «Programul zilei»
 FAIL  docs/mockups/ has no line in AGENTS.md: the agent will not know it exists
