@@ -10,6 +10,7 @@ Cele șase skill-uri de la laboratorul 3, scrise pentru repo-ul cu pagina de log
 | `unit-tests` | teste unitare pentru funcțiile din `js/`, cu `node --test` | automat |
 | `deploy-pages` | publică pe GitHub Pages și verifică pagina | doar la `/deploy-pages` |
 | `ai-log-draft` | ciorna intrării din `docs/ai-log.md`, în chat | automat |
+| `excalidraw-mockup` | macheta Excalidraw a unui ecran în `docs/mockups/`, în stilul comun | automat |
 
 ## Cum le folosești
 

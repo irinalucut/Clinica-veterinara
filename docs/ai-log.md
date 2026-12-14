@@ -60,3 +60,8 @@ TODO: your first entry. done :)
 - instruciones en agents.md (skills)
 -server host true(porque no iba )
 pluggin api false -false indica que quieres desactivar Options API para reducir funcionalidades del runtime de Vue que no necesitas.
+- scris interfete 
+-skill pt escalidraw (comprobar a ver si funciona y lo tiene en cuenta)
+-pg login 
+- machetas para todas las pantallas 32
+- 3 machetas para el mobil Animalele mele», «Programare nouă» y «Programul zilei»
