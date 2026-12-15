@@ -67,3 +67,4 @@ pluggin api false -false indica que quieres desactivar Options API para reducir 
 - 3 machetas para el mobil Animalele mele», «Programare nouă» y «Programul zilei»
 FAIL  docs/mockups/ has no line in AGENTS.md: the agent will not know it exists
 - conventions, decisions, hard rules y state .md completar los todo
+-mini baza de date in src data animale, medici, program_medici, programari, servicii, utilizatori 
