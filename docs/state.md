@@ -9,9 +9,11 @@ Update it at the end of a work session. Delete what is finished.
 
 - The mockups are done: 32 desktop screens and 3 mobile versions in
   docs/mockups/ (list and links in docs/mockups/README.md).
-- The app is still the Vite starter page (src/components/HelloWorld.vue).
-  Next step: write the first spec in docs/specs/, for the Login screen,
-  using docs/mockups/login.excalidraw.
+- The app has the login (docs/specs/login.md), the menu per role
+  (Proprietar, Medic, Recepție) and three screens: Animalele mele, Programare nouă, Programul zilei
+  (one spec each in docs/specs/, plus meniu-roluri.md). Asistent and Admin
+  can log in but have no screens yet. Next step: Irina tries the specs' behavior lines by
+  hand, then commits and checks the GitHub Pages version.
 
 ## Open questions
 

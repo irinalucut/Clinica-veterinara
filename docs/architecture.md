@@ -7,13 +7,14 @@ parts talk to each other. Describe the shape, not every file.
 
 - index.html: the single HTML page; loads src/main.js.
 - src/main.js: creates the Vue app, loads the global CSS and mounts App.vue on #app.
-- src/App.vue: the root component; holds the current role and the current
+- src/App.vue: the root component; holds the logged in user and the current
   screen, and decides what is shown on the page.
 - src/components/: Vue components: one per screen of docs/mockups/, plus the
-  shared parts (header, role menu). Today only HelloWorld.vue, from the Vite
-  starter.
-- src/data/: test data (not created yet; see Data below).
-- src/style.css: global styles; Tailwind CSS 4 is loaded here.
+  shared parts: LoginForm, AppHeader, RoleMenu (made of ButonMeniu), AnimalCard,
+  AnimalForm, AppointmentRow and StatusBadge.
+- src/data/: test data (see Data below).
+- src/utils/timp.js: helpers for dates and hours, used by the screens.
+- src/style.css: loads Tailwind CSS 4 and defines the colours of the mockups.
 - src/assets/: images imported by the components (bundled by Vite).
 - public/: static files copied as they are (favicon.svg, icons.svg).
 - .github/workflows/static.yml: builds the app and deploys it to GitHub Pages.
@@ -24,8 +25,8 @@ Everything runs in the browser; there is no server and no API.
 index.html → src/main.js → App.vue → components, through Vue component imports.
 
 There is no router (docs/decisions.md, 2026-12-14: No router in Status 1).
-App.vue shows a role selector (Proprietar, Medic, Asistent, Recepție, Admin)
-and the menu of that role; choosing a menu item changes the current screen,
+App.vue shows LoginForm until someone logs in, then the menu of that user's
+role (docs/decisions.md, 2026-12-15: The login decides the role); choosing a menu item changes the current screen,
 and App.vue shows that screen's component with v-if. The screens per role
 are the ones listed in docs/mockups/README.md.
 

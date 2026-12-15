@@ -1,5 +1,5 @@
 export const programMedici = [
-    // dr. Radu Marin: luni–vineri, 8–16
+    // dr. Ioana Matei: luni–vineri, 8–16
     { id: 1, medic_id: 1, zi_saptamana: 1, ora_start: "08:00", ora_sfarsit: "16:00" },
     { id: 2, medic_id: 1, zi_saptamana: 2, ora_start: "08:00", ora_sfarsit: "16:00" },
     { id: 3, medic_id: 1, zi_saptamana: 3, ora_start: "08:00", ora_sfarsit: "16:00" },

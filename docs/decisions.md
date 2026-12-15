@@ -15,6 +15,15 @@ Rejected: the alternatives considered and why they lost.
 
 ## Entries
 
+## 2026-12-15: The login decides the role
+Decision: the role comes from the logged in user; the role selector moves
+from the header to the login page, where it fills in a test account.
+Why: each user must see only the screens of their role. It costs one more
+step to change role in a demo. It is not security: without a server the
+password is not checked, and all the data is in the browser.
+Rejected: keeping the selector in the header, because any user could switch
+to another role.
+
 ## 2026-12-14: Props and emits from Status 1
 Decision: components talk to each other through props and emits from
 Status 1 on.
