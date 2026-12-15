@@ -23,5 +23,6 @@ src/ Vue app (components/, assets/) · public/ static files · .docker/ containe
 - docs/decisions.md: before you reopen a decision
 - docs/specs/: the spec, before you build anything
 - docs/mockups/: the wireframes; read before building or changing a screen
+- docs/explicaciones/: beginner's guide to each code file, in Spanish, with line numbers; after you change a code file, update its guide
 - docs/ai-log.md: the human's own AI log; read it, never edit it
 - .agents/skills/: procedures, one folder each; read the description at the top of each SKILL.md and follow the one that matches the task

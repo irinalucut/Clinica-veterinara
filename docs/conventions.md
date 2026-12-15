@@ -6,6 +6,7 @@ making a commit.
 ## Language
 
 Code, comments, commit messages and the files in docs/ are written in English.
+Exception: docs/explicaciones/ is in Spanish, because it is for studying the code.
 
 ## Code style
 
