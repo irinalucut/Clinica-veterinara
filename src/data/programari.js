@@ -1,6 +1,6 @@
 import { azi, adunaZile } from "../utils/timp.js"
 
-// The dates follow the real day, so the demo works on any date
+// The dates follow the real day
 const maine = adunaZile(azi(), 1)
 const poimaine = adunaZile(azi(), 2)
 
